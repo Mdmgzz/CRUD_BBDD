@@ -2,7 +2,6 @@ Una vez descargado el proyecto y con el servidor Apache y MariaDB en ejecución,
 
 Primero, accedemos al cliente de MariaDB/MySQL desde la terminal:
 
-```bash
 /opt/lampp/bin/mysql -u root
 A continuación, creamos la base de datos y la seleccionamos:
 
